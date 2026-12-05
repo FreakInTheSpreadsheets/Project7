@@ -1,0 +1,134 @@
+{
+  "completed_shards": 8,
+  "dashboard_modified": false,
+  "drive_saved": false,
+  "historical_bars": 1174490,
+  "live_authority_modified": false,
+  "repository": "FreakInTheSpreadsheets/Project7",
+  "run_id": "47478717048",
+  "schema": "ARGUS_RESEARCH_INTAKE_V2_RUN_RECEIPT",
+  "shards": [
+    {
+      "artifact_name": "argus-intake-v2-success-shard-0-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 42,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 1,
+        "RESEARCH_DATA_READY": 19,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1519,
+      "generated_at_utc": "2026-12-05T04:28:42.920869+00:00",
+      "rth_five_minute_bars": 135245,
+      "shard": 0,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-1-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 37,
+        "LOW_PRICE": 2,
+        "NO_BARS": 1,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 23
+      },
+      "cursor_after": 1506,
+      "generated_at_utc": "2026-12-05T04:28:41.380119+00:00",
+      "rth_five_minute_bars": 143763,
+      "shard": 1,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-2-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 33,
+        "LOW_PRICE": 1,
+        "NO_BARS": 1,
+        "RESEARCH_DATA_READY": 29
+      },
+      "cursor_after": 1550,
+      "generated_at_utc": "2026-12-05T04:28:45.143798+00:00",
+      "rth_five_minute_bars": 160132,
+      "shard": 2,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-3-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 30,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 2,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 27,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1567,
+      "generated_at_utc": "2026-12-05T04:28:35.208206+00:00",
+      "rth_five_minute_bars": 159598,
+      "shard": 3,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-4-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 27,
+        "LOW_PRICE": 2,
+        "NO_BARS": 1,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 32,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1437,
+      "generated_at_utc": "2026-12-05T04:30:06.540142+00:00",
+      "rth_five_minute_bars": 188339,
+      "shard": 4,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-5-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 40,
+        "LOW_DOLLAR_VOLUME": 1,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 19,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1524,
+      "generated_at_utc": "2026-12-05T04:30:04.393278+00:00",
+      "rth_five_minute_bars": 118282,
+      "shard": 5,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-6-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 30,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 2,
+        "NO_BARS": 9,
+        "RESEARCH_DATA_READY": 22
+      },
+      "cursor_after": 90,
+      "generated_at_utc": "2026-12-05T04:30:04.754495+00:00",
+      "rth_five_minute_bars": 138679,
+      "shard": 6,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-7-run-47478717048",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 35,
+        "LOW_PRICE": 1,
+        "NO_BARS": 8,
+        "RESEARCH_DATA_READY": 20
+      },
+      "cursor_after": 1390,
+      "generated_at_utc": "2026-12-05T04:30:13.314959+00:00",
+      "rth_five_minute_bars": 130452,
+      "shard": 7,
+      "symbols_processed": 64
+    }
+  ],
+  "status": "AWAITING_PRIVATE_CHATGPT_SCORING",
+  "symbols_processed": 512
+}
