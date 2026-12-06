@@ -1,17 +1,18 @@
 {
-  "cursor": 1582,
+  "cursor": 1646,
   "last_counts": {
-    "INSUFFICIENT_COMPLETE_SESSIONS": 33,
-    "NO_BARS": 8,
-    "RESEARCH_DATA_READY": 22,
-    "STALE_HISTORY": 1
+    "INSUFFICIENT_COMPLETE_SESSIONS": 29,
+    "LOW_PRICE": 1,
+    "NO_BARS": 4,
+    "RESEARCH_DATA_READY": 28,
+    "STALE_HISTORY": 2
   },
-  "last_run_id": "47606000797",
+  "last_run_id": "47656238004",
   "last_symbols_processed": 64,
   "queue_size": 1725,
   "retry_symbols": [],
   "schema": "ARGUS_GITHUB_INTAKE_SHARD_STATE_V2",
   "shard": 7,
   "source_digest_sha256": "c68b68c65fb65cd940d7a3aad1f8ab876727a17dab8cb040ad2d0a8e45b14ccf",
-  "updated_at_utc": "2026-12-06T04:03:01.453583+00:00"
+  "updated_at_utc": "2026-12-06T13:42:32.512003+00:00"
 }
