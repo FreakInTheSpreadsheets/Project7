@@ -1,0 +1,135 @@
+{
+  "completed_shards": 8,
+  "dashboard_modified": false,
+  "drive_saved": false,
+  "historical_bars": 1106378,
+  "live_authority_modified": false,
+  "repository": "FreakInTheSpreadsheets/Project7",
+  "run_id": "49950722927",
+  "schema": "ARGUS_RESEARCH_INTAKE_V2_RUN_RECEIPT",
+  "shards": [
+    {
+      "artifact_name": "argus-intake-v2-success-shard-0-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 31,
+        "LOW_PRICE": 1,
+        "NO_BARS": 6,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 23,
+        "STALE_HISTORY": 2
+      },
+      "cursor_after": 1013,
+      "generated_at_utc": "2026-12-17T01:28:49.527692+00:00",
+      "rth_five_minute_bars": 143428,
+      "shard": 0,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-1-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 36,
+        "LOW_PRICE": 1,
+        "NO_BARS": 7,
+        "RESEARCH_DATA_READY": 18,
+        "STALE_HISTORY": 2
+      },
+      "cursor_after": 993,
+      "generated_at_utc": "2026-12-17T01:28:37.329228+00:00",
+      "rth_five_minute_bars": 114548,
+      "shard": 1,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-2-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 32,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 2,
+        "NO_BARS": 4,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 24
+      },
+      "cursor_after": 1061,
+      "generated_at_utc": "2026-12-17T01:28:54.034168+00:00",
+      "rth_five_minute_bars": 140655,
+      "shard": 2,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-3-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 32,
+        "LOW_DOLLAR_VOLUME": 2,
+        "LOW_PRICE": 2,
+        "NO_BARS": 1,
+        "RESEARCH_DATA_READY": 27
+      },
+      "cursor_after": 1089,
+      "generated_at_utc": "2026-12-17T01:28:51.545185+00:00",
+      "rth_five_minute_bars": 164860,
+      "shard": 3,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-4-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 36,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 23,
+        "STALE_HISTORY": 2
+      },
+      "cursor_after": 890,
+      "generated_at_utc": "2026-12-17T01:30:05.360441+00:00",
+      "rth_five_minute_bars": 132202,
+      "shard": 4,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-5-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 30,
+        "NO_BARS": 8,
+        "RESEARCH_DATA_READY": 25,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1020,
+      "generated_at_utc": "2026-12-17T01:30:14.757872+00:00",
+      "rth_five_minute_bars": 141042,
+      "shard": 5,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-6-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 37,
+        "LOW_PRICE": 2,
+        "NO_BARS": 2,
+        "NO_VALID_RTH_BARS": 3,
+        "RESEARCH_DATA_READY": 19,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1242,
+      "generated_at_utc": "2026-12-17T01:30:14.688342+00:00",
+      "rth_five_minute_bars": 121674,
+      "shard": 6,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-7-run-49950722927",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 33,
+        "LOW_PRICE": 2,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 24,
+        "STALE_HISTORY": 2
+      },
+      "cursor_after": 817,
+      "generated_at_utc": "2026-12-17T01:30:24.554154+00:00",
+      "rth_five_minute_bars": 147969,
+      "shard": 7,
+      "symbols_processed": 64
+    }
+  ],
+  "status": "AWAITING_PRIVATE_CHATGPT_SCORING",
+  "symbols_processed": 512
+}
