@@ -1,0 +1,138 @@
+{
+  "completed_shards": 8,
+  "dashboard_modified": false,
+  "drive_saved": false,
+  "historical_bars": 1121548,
+  "live_authority_modified": false,
+  "repository": "FreakInTheSpreadsheets/Project7",
+  "run_id": "50405317390",
+  "schema": "ARGUS_RESEARCH_INTAKE_V2_RUN_RECEIPT",
+  "shards": [
+    {
+      "artifact_name": "argus-intake-v2-success-shard-0-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 41,
+        "LOW_PRICE": 2,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 17,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1269,
+      "generated_at_utc": "2026-12-18T22:53:36.686989+00:00",
+      "rth_five_minute_bars": 120933,
+      "shard": 0,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-1-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 42,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 1,
+        "NO_BARS": 2,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 16,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1249,
+      "generated_at_utc": "2026-12-18T22:53:33.905944+00:00",
+      "rth_five_minute_bars": 109853,
+      "shard": 1,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-2-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 24,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 1,
+        "NO_BARS": 4,
+        "RESEARCH_DATA_READY": 33,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1317,
+      "generated_at_utc": "2026-12-18T22:53:45.140657+00:00",
+      "rth_five_minute_bars": 184538,
+      "shard": 2,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-3-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 24,
+        "LOW_PRICE": 2,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 32,
+        "STALE_HISTORY": 3
+      },
+      "cursor_after": 1345,
+      "generated_at_utc": "2026-12-18T22:53:52.543845+00:00",
+      "rth_five_minute_bars": 186309,
+      "shard": 3,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-4-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 41,
+        "LOW_PRICE": 3,
+        "NO_BARS": 9,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 9,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1144,
+      "generated_at_utc": "2026-12-18T22:55:06.114647+00:00",
+      "rth_five_minute_bars": 89917,
+      "shard": 4,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-5-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 37,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 1,
+        "NO_BARS": 2,
+        "RESEARCH_DATA_READY": 22,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1276,
+      "generated_at_utc": "2026-12-18T22:54:58.630336+00:00",
+      "rth_five_minute_bars": 146121,
+      "shard": 5,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-6-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 32,
+        "NO_BARS": 4,
+        "RESEARCH_DATA_READY": 25,
+        "STALE_HISTORY": 3
+      },
+      "cursor_after": 1498,
+      "generated_at_utc": "2026-12-18T22:55:16.390621+00:00",
+      "rth_five_minute_bars": 144984,
+      "shard": 6,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-7-run-50405317390",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 36,
+        "LOW_PRICE": 2,
+        "NO_BARS": 1,
+        "RESEARCH_DATA_READY": 24,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1073,
+      "generated_at_utc": "2026-12-18T22:55:28.839652+00:00",
+      "rth_five_minute_bars": 138893,
+      "shard": 7,
+      "symbols_processed": 64
+    }
+  ],
+  "status": "AWAITING_PRIVATE_CHATGPT_SCORING",
+  "symbols_processed": 512
+}
