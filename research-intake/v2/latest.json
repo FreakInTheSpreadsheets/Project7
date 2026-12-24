@@ -2,126 +2,127 @@
   "completed_shards": 8,
   "dashboard_modified": false,
   "drive_saved": false,
-  "historical_bars": 1152407,
+  "historical_bars": 1090321,
   "live_authority_modified": false,
   "repository": "FreakInTheSpreadsheets/Project7",
-  "run_id": "51567217965",
+  "run_id": "51682970587",
   "schema": "ARGUS_RESEARCH_INTAKE_V2_RUN_RECEIPT",
   "shards": [
     {
-      "artifact_name": "argus-intake-v2-success-shard-0-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-0-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 32,
-        "NO_BARS": 2,
-        "RESEARCH_DATA_READY": 29,
+        "INSUFFICIENT_COMPLETE_SESSIONS": 43,
+        "LOW_DOLLAR_VOLUME": 1,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 16,
         "STALE_HISTORY": 1
       },
-      "cursor_after": 827,
-      "generated_at_utc": "2026-12-24T10:39:19.483473+00:00",
-      "rth_five_minute_bars": 169276,
+      "cursor_after": 891,
+      "generated_at_utc": "2026-12-24T23:04:41.083137+00:00",
+      "rth_five_minute_bars": 122170,
       "shard": 0,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-1-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-1-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 36,
-        "LOW_DOLLAR_VOLUME": 1,
-        "LOW_PRICE": 1,
-        "NO_BARS": 2,
-        "RESEARCH_DATA_READY": 22,
-        "STALE_HISTORY": 2
+        "INSUFFICIENT_COMPLETE_SESSIONS": 40,
+        "NO_BARS": 1,
+        "RESEARCH_DATA_READY": 23
       },
-      "cursor_after": 800,
-      "generated_at_utc": "2026-12-24T10:39:07.257171+00:00",
-      "rth_five_minute_bars": 149611,
+      "cursor_after": 864,
+      "generated_at_utc": "2026-12-24T23:04:50.546522+00:00",
+      "rth_five_minute_bars": 132941,
       "shard": 1,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-2-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-2-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 38,
-        "LOW_PRICE": 1,
-        "NO_BARS": 2,
-        "RESEARCH_DATA_READY": 21,
-        "STALE_HISTORY": 2
+        "INSUFFICIENT_COMPLETE_SESSIONS": 37,
+        "RESEARCH_DATA_READY": 27
       },
-      "cursor_after": 892,
-      "generated_at_utc": "2026-12-24T10:39:20.296852+00:00",
-      "rth_five_minute_bars": 128448,
+      "cursor_after": 956,
+      "generated_at_utc": "2026-12-24T23:05:16.213435+00:00",
+      "rth_five_minute_bars": 152122,
       "shard": 2,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-3-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-3-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 36,
-        "LOW_PRICE": 2,
-        "NO_BARS": 5,
-        "RESEARCH_DATA_READY": 21
+        "INSUFFICIENT_COMPLETE_SESSIONS": 42,
+        "LOW_PRICE": 1,
+        "NO_BARS": 4,
+        "RESEARCH_DATA_READY": 17
       },
-      "cursor_after": 931,
-      "generated_at_utc": "2026-12-24T10:39:09.129508+00:00",
-      "rth_five_minute_bars": 132022,
+      "cursor_after": 995,
+      "generated_at_utc": "2026-12-24T23:04:42.434035+00:00",
+      "rth_five_minute_bars": 120934,
       "shard": 3,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-4-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-4-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 38,
-        "LOW_DOLLAR_VOLUME": 1,
-        "NO_BARS": 3,
-        "RESEARCH_DATA_READY": 21,
-        "STALE_HISTORY": 1
+        "INSUFFICIENT_COMPLETE_SESSIONS": 37,
+        "LOW_DOLLAR_VOLUME": 2,
+        "LOW_PRICE": 3,
+        "NO_BARS": 1,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 18,
+        "STALE_HISTORY": 2
       },
-      "cursor_after": 661,
-      "generated_at_utc": "2026-12-24T10:40:34.640215+00:00",
-      "rth_five_minute_bars": 135420,
+      "cursor_after": 725,
+      "generated_at_utc": "2026-12-24T23:06:10.971452+00:00",
+      "rth_five_minute_bars": 139319,
       "shard": 4,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-5-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-5-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 40,
-        "LOW_PRICE": 1,
-        "RESEARCH_DATA_READY": 22,
+        "INSUFFICIENT_COMPLETE_SESSIONS": 30,
+        "LOW_DOLLAR_VOLUME": 1,
+        "NO_BARS": 6,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 25,
         "STALE_HISTORY": 1
       },
-      "cursor_after": 836,
-      "generated_at_utc": "2026-12-24T10:40:47.340856+00:00",
-      "rth_five_minute_bars": 142882,
+      "cursor_after": 900,
+      "generated_at_utc": "2026-12-24T23:06:04.890447+00:00",
+      "rth_five_minute_bars": 139383,
       "shard": 5,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-6-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-6-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 28,
+        "INSUFFICIENT_COMPLETE_SESSIONS": 31,
+        "LOW_DOLLAR_VOLUME": 2,
         "LOW_PRICE": 2,
-        "NO_BARS": 8,
-        "RESEARCH_DATA_READY": 25,
+        "NO_BARS": 5,
+        "RESEARCH_DATA_READY": 23,
         "STALE_HISTORY": 1
       },
-      "cursor_after": 1132,
-      "generated_at_utc": "2026-12-24T10:40:46.068537+00:00",
-      "rth_five_minute_bars": 142994,
+      "cursor_after": 1196,
+      "generated_at_utc": "2026-12-24T23:06:20.468742+00:00",
+      "rth_five_minute_bars": 146251,
       "shard": 6,
       "symbols_processed": 64
     },
     {
-      "artifact_name": "argus-intake-v2-success-shard-7-run-51567217965",
+      "artifact_name": "argus-intake-v2-success-shard-7-run-51682970587",
       "counts": {
-        "INSUFFICIENT_COMPLETE_SESSIONS": 39,
+        "INSUFFICIENT_COMPLETE_SESSIONS": 41,
         "NO_BARS": 1,
-        "RESEARCH_DATA_READY": 22,
+        "NO_VALID_RTH_BARS": 1,
+        "RESEARCH_DATA_READY": 19,
         "STALE_HISTORY": 2
       },
-      "cursor_after": 564,
-      "generated_at_utc": "2026-12-24T10:40:54.097959+00:00",
-      "rth_five_minute_bars": 151754,
+      "cursor_after": 628,
+      "generated_at_utc": "2026-12-24T23:06:51.164788+00:00",
+      "rth_five_minute_bars": 137201,
       "shard": 7,
       "symbols_processed": 64
     }
