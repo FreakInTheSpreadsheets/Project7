@@ -1,0 +1,134 @@
+{
+  "completed_shards": 8,
+  "dashboard_modified": false,
+  "drive_saved": false,
+  "historical_bars": 1143766,
+  "live_authority_modified": false,
+  "repository": "FreakInTheSpreadsheets/Project7",
+  "run_id": "51975548339",
+  "schema": "ARGUS_RESEARCH_INTAKE_V2_RUN_RECEIPT",
+  "shards": [
+    {
+      "artifact_name": "argus-intake-v2-success-shard-0-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 40,
+        "LOW_PRICE": 1,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 18,
+        "STALE_HISTORY": 2
+      },
+      "cursor_after": 1275,
+      "generated_at_utc": "2026-12-26T16:31:33.982406+00:00",
+      "rth_five_minute_bars": 124480,
+      "shard": 0,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-1-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 43,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 1,
+        "NO_BARS": 2,
+        "RESEARCH_DATA_READY": 16,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1248,
+      "generated_at_utc": "2026-12-26T16:31:23.653335+00:00",
+      "rth_five_minute_bars": 111659,
+      "shard": 1,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-2-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 29,
+        "LOW_DOLLAR_VOLUME": 1,
+        "LOW_PRICE": 1,
+        "NO_BARS": 1,
+        "RESEARCH_DATA_READY": 29,
+        "STALE_HISTORY": 3
+      },
+      "cursor_after": 1340,
+      "generated_at_utc": "2026-12-26T16:31:27.987796+00:00",
+      "rth_five_minute_bars": 176206,
+      "shard": 2,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-3-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 25,
+        "LOW_PRICE": 3,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 32,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1379,
+      "generated_at_utc": "2026-12-26T16:31:26.632890+00:00",
+      "rth_five_minute_bars": 188121,
+      "shard": 3,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-4-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 37,
+        "LOW_PRICE": 1,
+        "NO_BARS": 8,
+        "RESEARCH_DATA_READY": 17,
+        "STALE_HISTORY": 1
+      },
+      "cursor_after": 1109,
+      "generated_at_utc": "2026-12-26T16:32:53.638688+00:00",
+      "rth_five_minute_bars": 128027,
+      "shard": 4,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-5-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 35,
+        "LOW_DOLLAR_VOLUME": 1,
+        "NO_BARS": 5,
+        "RESEARCH_DATA_READY": 20,
+        "STALE_HISTORY": 3
+      },
+      "cursor_after": 1284,
+      "generated_at_utc": "2026-12-26T16:32:59.745226+00:00",
+      "rth_five_minute_bars": 143377,
+      "shard": 5,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-6-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 42,
+        "RESEARCH_DATA_READY": 19,
+        "STALE_HISTORY": 3
+      },
+      "cursor_after": 1580,
+      "generated_at_utc": "2026-12-26T16:33:13.259158+00:00",
+      "rth_five_minute_bars": 130606,
+      "shard": 6,
+      "symbols_processed": 64
+    },
+    {
+      "artifact_name": "argus-intake-v2-success-shard-7-run-51975548339",
+      "counts": {
+        "INSUFFICIENT_COMPLETE_SESSIONS": 35,
+        "LOW_DOLLAR_VOLUME": 2,
+        "NO_BARS": 3,
+        "RESEARCH_DATA_READY": 21,
+        "STALE_HISTORY": 3
+      },
+      "cursor_after": 1012,
+      "generated_at_utc": "2026-12-26T16:33:05.539227+00:00",
+      "rth_five_minute_bars": 141290,
+      "shard": 7,
+      "symbols_processed": 64
+    }
+  ],
+  "status": "AWAITING_PRIVATE_CHATGPT_SCORING",
+  "symbols_processed": 512
+}
